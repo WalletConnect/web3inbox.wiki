@@ -12,7 +12,7 @@ supporting [Chat](https://docs.walletconnect.com/2.0/specs/clients/chat/) and
 
 All the files relating to the proxy are found under `src/w3iProxy`. 
 
-Read more about the proxy [here](W3iProxy.md).
+Read more about the proxy [here](W3iProxy).
 
 ## W3i Context
 This is the central context provider for Web3Inbox, that for the most part just observers the
@@ -21,7 +21,7 @@ This is the central context provider for Web3Inbox, that for the most part just 
 The context provider lives under `src/contexts/W3iContext/index.tsx`, the context's state shape is
 declared in `src/contexts/W3iContext/context.tsx`.
 
-Read more about the proxy [here](W3iContext.md).
+Read more about the proxy [here](W3iContext).
 
 
 

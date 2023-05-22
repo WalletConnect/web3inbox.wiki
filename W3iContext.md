@@ -1,7 +1,7 @@
 # W3i Context
 
 This is the central context provider for Web3Inbox, that for the most part just observers the
-[Observables](https://rxjs.dev/guide/observable) that [W3i Proxy](W3iProxy.md) generates on demand. 
+[Observables](https://rxjs.dev/guide/observable) that [W3i Proxy](W3iProxy) generates on demand. 
 
 The context provider lives under `src/contexts/W3iContext/index.tsx`, the context's state shape is
 declared in `src/contexts/W3iContext/context.tsx`.

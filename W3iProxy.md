@@ -32,19 +32,19 @@ WalletConnect API, (Eg chat), they provide an almost identicle replica of the AP
 spec. 
 
 There are currently 3 Facades within `w3iProxy`:
-1. [Chat](ChatFacade.md)
-2. [Push](PushFacade.md)
-3. [Auth](AuthFacade.md)
+1. [Chat](ChatFacade)
+2. [Push](PushFacade)
+3. [Auth](AuthFacade)
 
 ### Providers
 For each facade, there are 2 providers. One `external`, one `internal`. True to their name, the
 `internal` provider manages state internally. For example, in the case `push`, the internal
 provider manages the [JS push client](https://github.com/walletconnect/push-client-js) to get data
 about active subscriptions and other state. In the case of the `external` provider, all state comes
-from external sources through [Communicators](Communicators.md).
+from external sources through [Communicators](Communicators).
 
 ### Communicators
-There are 4 [communicators](Communicators.md) in w3i, they are what enables communication with
+There are 4 [communicators](Communicators) in w3i, they are what enables communication with
 outside sources. The current communicators are:
 1. [JsCommunicator](https://github.com/WalletConnect/web3inbox/blob/main/src/w3iProxy/externalCommunicators/jsCommunicator.ts)
 2. [iOSCommunicator](https://github.com/WalletConnect/web3inbox/blob/main/src/w3iProxy/externalCommunicators/iosCommunicator.ts)
