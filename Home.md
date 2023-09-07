@@ -8,7 +8,7 @@ also help those who want to develop new providers or create w3i-sdk clients for 
 This is the central state provider for all of web3inbox, there is some bits state that may come in
 from outside the proxy, but that is typically state unrelated to its central features. Currently
 supporting [Chat](https://docs.walletconnect.com/2.0/specs/clients/chat/) and
-[Notify](https://docs.walletconnect.com/2.0/specs/clients/push/).
+[Notify](https://specs.walletconnect.com/2.0/specs/clients/notify/).
 
 All the files relating to the proxy are found under `src/w3iProxy`. 
 
